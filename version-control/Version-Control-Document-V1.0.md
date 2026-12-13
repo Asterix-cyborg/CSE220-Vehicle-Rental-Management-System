@@ -30,7 +30,7 @@ The following table records the artifact versions documented by the project team
 | DOC-01-FR | Functional Requirements Specification | V-1.1 | Pratyush Bidari | Anil Dhungana | 2026-12-12 | Under Review; standalone requirements document prepared from the project report. |
 | DOC-01-NFR | Non-Functional Requirements Specification | V-1.0 | Saurav Shah | Pratyush Bidari | 2026-12-12 | Under Review; initial standalone NFR document prepared from the project report. |
 | DOC-02-DSGN | UML Design Specification | V-1.1 | Anil Dhungana | Saurav Shah | 2026-12-12 | Version recorded in the project report; design artifacts are maintained in the design folder. |
-| DOC-03-TC | Test Case Specification | V-1.0 | Pratyush Bidari, Anil Dhungana, Saurav Shah | Anil Dhungana | 2026-12-12 | Test cases prepared in a spreadsheet; the spreadsheet link is included in the main project report. |
+| DOC-03-TC | Test Case Specification | V-1.0 | Pratyush Bidari, Anil Dhungana, Saurav Shah | Not Required | 2026-12-12 | Test cases prepared in a spreadsheet; review is not required. [Google Sheets](https://docs.google.com/spreadsheets/d/1Xa-VEK07VJZ-OeNNAtrIxH08BA4zGndeZTkJiPX0f7Q/edit?usp=sharing) |
 
 ## 3. Change Log
 
